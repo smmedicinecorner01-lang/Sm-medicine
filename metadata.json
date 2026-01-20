@@ -1,0 +1,7 @@
+{
+  "name": "PharmaOrder Pro01",
+  "description": "A high-performance medicine ordering system for pharmacies to connect with pharmaceutical company representatives via WhatsApp, featuring cross-device backup and duplicate prevention.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
